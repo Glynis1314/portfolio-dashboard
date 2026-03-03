@@ -4,7 +4,8 @@ import Stats from "../components/Stats";
 import Skills from "../components/Skills";
 import Projects from "../components/Projects";
 import Contact from "../components/Contact";
-import DSAChart from "../components/DSAChart";
+import Experience from "../components/Experience";
+import Leadership from "../components/Leadership";
 
 function Dashboard() {
   return (
@@ -16,8 +17,9 @@ function Dashboard() {
         <div className="max-w-6xl mx-auto space-y-10">
           <Overview />
           <Stats />
+          <Experience />
+          <Leadership />
           <Skills />
-          <DSAChart />
           <Projects />
           <Contact />
         </div>

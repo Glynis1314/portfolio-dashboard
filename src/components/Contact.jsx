@@ -42,6 +42,20 @@ function Contact() {
             linkedin.com/in/glynisdmello
           </a>
         </p>
+
+
+        <p>
+          <span className="font-medium text-[#1E293B]">LeetCode:</span>{" "}
+          <a
+            href="https://leetcode.com/u/Glynis1/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="text-[#0F766E] hover:underline"
+           >
+             leetcode.com/u/Glynis1
+           </a>
+        </p>
+
       </div>
     </section>
   );

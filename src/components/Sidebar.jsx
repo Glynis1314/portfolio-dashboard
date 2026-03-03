@@ -6,9 +6,12 @@ function Sidebar() {
   const menuItems = [
     { name: "Overview", id: "overview" },
     { name: "Stats", id: "stats" },
+    { name: "Experience", id: "experience" },
+    { name: "Leadership", id: "leadership" },
     { name: "Skills", id: "skills" },
     { name: "Projects", id: "projects" },
     { name: "Contact", id: "contact" },
+
   ];
 
   const handleScroll = (id) => {

@@ -1,20 +1,13 @@
-import {
-  BarChart,
-  Bar,
-  XAxis,
-  YAxis,
-  Tooltip,
-  ResponsiveContainer,
-} from "recharts";
-
 function Skills() {
-  const data = [
-    { name: "Java", level: 85 },
-    { name: "Python", level: 80 },
-    { name: "React", level: 75 },
-    { name: "Django", level: 70 },
-    { name: "SQL", level: 78 },
-    { name: "Git", level: 82 },
+  const skills = [
+    "Java",
+    "Python",
+    "React",
+    "Django",
+    "SQL",
+    "Git",
+    "HTML",
+    "CSS",
   ];
 
   return (
@@ -23,18 +16,18 @@ function Skills() {
       className="bg-white p-8 rounded-2xl shadow-md hover:shadow-lg transition duration-300"
     >
       <h3 className="text-2xl font-semibold mb-8 text-[#1E293B]">
-        Technical Skills Overview
+        Technical Skills
       </h3>
 
-      <div className="w-full h-80">
-        <ResponsiveContainer>
-          <BarChart data={data}>
-            <XAxis dataKey="name" stroke="#64748B" />
-            <YAxis />
-            <Tooltip />
-            <Bar dataKey="level" fill="#0F766E" radius={[6, 6, 0, 0]} />
-          </BarChart>
-        </ResponsiveContainer>
+      <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-4">
+        {skills.map((skill, index) => (
+          <div
+            key={index}
+            className="bg-[#F1F5F9] px-4 py-3 rounded-lg text-center font-medium text-[#475569] hover:bg-[#E2E8F0] transition"
+          >
+            {skill}
+          </div>
+        ))}
       </div>
     </section>
   );

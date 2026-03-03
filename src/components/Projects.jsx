@@ -6,20 +6,37 @@ function Projects() {
       </h3>
 
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+
         <ProjectCard
-          title="Fraud Detection System"
-          description="Machine learning model to detect fraudulent financial transactions using classification algorithms."
-          tech="Python, Scikit-learn, Pandas"
-          github="https://github.com/YOUR_USERNAME/fraud-detection"
+          title="Local AI Agent"
+          description="A locally running AI agent capable of executing intelligent tasks and automating workflows without relying on external cloud APIs."
+          tech="Python, AI Agents, LLM Integration"
+          github="https://github.com/Glynis1314/local-ai-agent"
           live="#"
         />
 
         <ProjectCard
-          title="Django Web Application"
-          description="Full-stack web application built using Django with authentication and database integration."
-          tech="Django, SQLite, HTML, CSS"
-          github="https://github.com/YOUR_USERNAME/django-project"
+          title="Quickbite"
+          description="A web application where users input available ingredients and receive recipe suggestions dynamically. Designed with a clean UI and powered by Python backend logic."
+          tech="HTML, CSS, Python"
+          github="https://github.com/Glynis1314/Quickbite"
           live="#"
+        />
+
+        <ProjectCard
+            title="Urbanroutee (Carpooling Platform)"
+             description="Full-stack carpooling web application with user authentication, route matching, and trip coordination. Achieved Top 6 at Nexolve Hackathon."
+            tech="React, Node.js, Express, MongoDB"
+            github="https://github.com/Glynis1314/Urbanroutee"
+            live="#"
+        />
+
+        <ProjectCard
+            title="AI Resume Chatbot (TypeScript)"
+             description="An AI-powered interactive resume built in TypeScript where users can ask natural language questions about a candidate’s experience, skills, and projects through a conversational interface."
+            tech="TypeScript, AI Integration, Chat Interface"
+            github="https://github.com/Glynis1314/ai-portfolio"
+            live="#"
         />
       </div>
     </section>

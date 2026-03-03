@@ -1,3 +1,5 @@
+import { SiLeetcode } from "react-icons/si";
+
 function Overview() {
   return (
     <section
@@ -38,6 +40,16 @@ function Overview() {
         >
           View GitHub
         </a>
+        <a
+          href="https://leetcode.com/u/Glynis1/"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="border border-[#0F766E] text-[#0F766E] px-6 py-3 rounded-lg hover:bg-[#E6FFFA] transition duration-200"
+        >
+           <SiLeetcode size={18} />
+           LeetCode Profile
+         </a>
+
       </div>
     </section>
   );

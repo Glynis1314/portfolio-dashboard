@@ -1,9 +1,9 @@
 function Stats() {
   const stats = [
-    { title: "Projects", value: "3" },
-    { title: "DSA Solved", value: "150+" },
+    { title: "Projects", value: "5" },
+    { title: "DSA Problems Solved", value: "200+" },
     { title: "Technologies", value: "8+" },
-    { title: "Certifications", value: "2" },
+    { title: "GitHub Repositories", value: "15+" },
   ];
 
   return (
